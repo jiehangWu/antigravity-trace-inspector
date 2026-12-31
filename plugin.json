@@ -1,0 +1,21 @@
+{
+  "name": "trace-inspector",
+  "displayName": "Trace Inspector",
+  "description": "Inspect Antigravity agent conversation traces with an interactive waterfall timeline, token and cache analytics, full-step detail viewer, subagent linking, and trace debugging tools.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "jiehangWu",
+    "url": "https://github.com/jiehangWu"
+  },
+  "homepage": "https://github.com/jiehangWu/antigravity-trace-inspector",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiehangWu/antigravity-trace-inspector"
+  },
+  "suggestedPrompts": [
+    "Open the Trace Inspector for my most recent conversation",
+    "Inspect my latest trace and break down token usage, cache hit rate, and slowest tools",
+    "Find recent conversations with tool errors and diagnose what failed"
+  ]
+}

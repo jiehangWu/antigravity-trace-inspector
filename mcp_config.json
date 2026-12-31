@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trace-inspector": {
+      "command": "bash",
+      "args": ["${PLUGIN_ROOT}/bin/trace-inspector-server"]
+    }
+  }
+}
